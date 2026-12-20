@@ -1,0 +1,435 @@
+{
+  "generated_at": "2026-12-20T17:54:46+0530",
+  "runtime_seconds": 68.3,
+  "dataset": {
+    "name": "PhysioNet EEG Motor Movement/Imagery Dataset v1.0.0",
+    "doi": "10.13026/C28G6P",
+    "runs": [
+      7,
+      8
+    ],
+    "task": "imagined left vs right fist",
+    "sfreq_hz": 160.0,
+    "window_s": [
+      0.5,
+      3.5
+    ],
+    "subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "trials_total": 450,
+    "channels_total": 64,
+    "channels_decoder": [
+      "Fc3",
+      "Fc1",
+      "Fcz",
+      "Fc2",
+      "Fc4",
+      "C5",
+      "C3",
+      "C1",
+      "Cz",
+      "C2",
+      "C4",
+      "C6",
+      "Cp3",
+      "Cp1",
+      "Cpz",
+      "Cp2",
+      "Cp4"
+    ],
+    "chance_accuracy": 0.5
+  },
+  "within_subject_5fold": {
+    "bandpower_lda": {
+      "mean": 0.5444444444444445,
+      "sd": 0.14942570839063246,
+      "min": 0.3,
+      "max": 0.8,
+      "n": 15,
+      "pooled_accuracy": 0.5444444444444444,
+      "pooled_confusion": [
+        [
+          123,
+          103
+        ],
+        [
+          102,
+          122
+        ]
+      ]
+    },
+    "csp_lda": {
+      "mean": 0.5777777777777777,
+      "sd": 0.20650787550479197,
+      "min": 0.26666666666666666,
+      "max": 0.9666666666666667,
+      "n": 15,
+      "pooled_accuracy": 0.5777777777777777,
+      "pooled_confusion": [
+        [
+          132,
+          94
+        ],
+        [
+          96,
+          128
+        ]
+      ]
+    },
+    "tangent_lda": {
+      "mean": 0.6333333333333333,
+      "sd": 0.2185812841434,
+      "min": 0.26666666666666666,
+      "max": 1.0,
+      "n": 15,
+      "pooled_accuracy": 0.6333333333333333,
+      "pooled_confusion": [
+        [
+          149,
+          77
+        ],
+        [
+          88,
+          136
+        ]
+      ]
+    }
+  },
+  "cross_run_transfer": {
+    "summary": {
+      "tangent_lda": {
+        "mean": 0.5933333333333335,
+        "sd": 0.1991168239465065,
+        "min": 0.2,
+        "max": 1.0,
+        "n": 30
+      },
+      "bandpower_lda": {
+        "mean": 0.5444444444444444,
+        "sd": 0.08591777827227572,
+        "min": 0.4,
+        "max": 0.7333333333333333,
+        "n": 30
+      }
+    },
+    "per_fold": [
+      {
+        "subject": "S001",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.7333333333333333,
+        "bandpower_lda_accuracy": 0.7333333333333333
+      },
+      {
+        "subject": "S001",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.8,
+        "bandpower_lda_accuracy": 0.6
+      },
+      {
+        "subject": "S002",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.6666666666666666,
+        "bandpower_lda_accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S002",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.6666666666666666,
+        "bandpower_lda_accuracy": 0.6
+      },
+      {
+        "subject": "S003",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.3333333333333333,
+        "bandpower_lda_accuracy": 0.6
+      },
+      {
+        "subject": "S003",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.2,
+        "bandpower_lda_accuracy": 0.6
+      },
+      {
+        "subject": "S004",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.5333333333333333,
+        "bandpower_lda_accuracy": 0.6
+      },
+      {
+        "subject": "S004",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.7333333333333333,
+        "bandpower_lda_accuracy": 0.6
+      },
+      {
+        "subject": "S005",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.4666666666666667,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S005",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.4666666666666667,
+        "bandpower_lda_accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S006",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.4,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S006",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.2,
+        "bandpower_lda_accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S007",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 1.0,
+        "bandpower_lda_accuracy": 0.6666666666666666
+      },
+      {
+        "subject": "S007",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 1.0,
+        "bandpower_lda_accuracy": 0.6
+      },
+      {
+        "subject": "S008",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.6,
+        "bandpower_lda_accuracy": 0.6666666666666666
+      },
+      {
+        "subject": "S008",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.6666666666666666,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S009",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.4,
+        "bandpower_lda_accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S009",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.5333333333333333,
+        "bandpower_lda_accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S010",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.5333333333333333,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S010",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.7333333333333333,
+        "bandpower_lda_accuracy": 0.6666666666666666
+      },
+      {
+        "subject": "S011",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.4,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S011",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.4666666666666667,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S012",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.7333333333333333,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S012",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.6,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S013",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.8,
+        "bandpower_lda_accuracy": 0.4
+      },
+      {
+        "subject": "S013",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.8666666666666667,
+        "bandpower_lda_accuracy": 0.4666666666666667
+      },
+      {
+        "subject": "S014",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.4666666666666667,
+        "bandpower_lda_accuracy": 0.4
+      },
+      {
+        "subject": "S014",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.6,
+        "bandpower_lda_accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S015",
+        "train_run": 7,
+        "test_run": 8,
+        "tangent_lda_accuracy": 0.6,
+        "bandpower_lda_accuracy": 0.5333333333333333
+      },
+      {
+        "subject": "S015",
+        "train_run": 8,
+        "test_run": 7,
+        "tangent_lda_accuracy": 0.6,
+        "bandpower_lda_accuracy": 0.6666666666666666
+      }
+    ]
+  },
+  "per_subject_within": {
+    "S001": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.6333333333333333,
+      "csp_lda_accuracy": 0.4666666666666667,
+      "tangent_lda_accuracy": 0.7
+    },
+    "S002": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.7333333333333333,
+      "csp_lda_accuracy": 0.7333333333333333,
+      "tangent_lda_accuracy": 0.9
+    },
+    "S003": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.5,
+      "csp_lda_accuracy": 0.26666666666666666,
+      "tangent_lda_accuracy": 0.26666666666666666
+    },
+    "S004": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.4666666666666667,
+      "csp_lda_accuracy": 0.5666666666666667,
+      "tangent_lda_accuracy": 0.7333333333333333
+    },
+    "S005": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.4666666666666667,
+      "csp_lda_accuracy": 0.6,
+      "tangent_lda_accuracy": 0.5
+    },
+    "S006": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.6666666666666666,
+      "csp_lda_accuracy": 0.36666666666666664,
+      "tangent_lda_accuracy": 0.4666666666666667
+    },
+    "S007": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.5666666666666667,
+      "csp_lda_accuracy": 0.9666666666666667,
+      "tangent_lda_accuracy": 1.0
+    },
+    "S008": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.36666666666666664,
+      "csp_lda_accuracy": 0.7333333333333333,
+      "tangent_lda_accuracy": 0.6
+    },
+    "S009": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.6666666666666666,
+      "csp_lda_accuracy": 0.3333333333333333,
+      "tangent_lda_accuracy": 0.4666666666666667
+    },
+    "S010": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.7,
+      "csp_lda_accuracy": 0.8333333333333334,
+      "tangent_lda_accuracy": 0.7333333333333333
+    },
+    "S011": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.3,
+      "csp_lda_accuracy": 0.26666666666666666,
+      "tangent_lda_accuracy": 0.3333333333333333
+    },
+    "S012": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.5,
+      "csp_lda_accuracy": 0.6333333333333333,
+      "tangent_lda_accuracy": 0.9
+    },
+    "S013": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.4,
+      "csp_lda_accuracy": 0.7,
+      "tangent_lda_accuracy": 0.8
+    },
+    "S014": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.4,
+      "csp_lda_accuracy": 0.5666666666666667,
+      "tangent_lda_accuracy": 0.43333333333333335
+    },
+    "S015": {
+      "n_trials": 30,
+      "bandpower_lda_accuracy": 0.8,
+      "csp_lda_accuracy": 0.6333333333333333,
+      "tangent_lda_accuracy": 0.6666666666666666
+    }
+  }
+}

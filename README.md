@@ -23,9 +23,9 @@ Cpz, Cp2, Cp4). Chance is 50%.
 | same trials, CSP + LDA | 57.8% (sd 20.7) |
 | same trials, log band power + LDA | 54.4% (sd 14.9) |
 | across sessions: train on run 7, use on run 8, and the reverse | 59.3% (30 folds) |
-| information transfer at 63.3% | 0.024 bits/decision |
-| rate with a 3 s decision window + 1 s turnaround | 0.36 bits/min |
-| rate at the dataset's own pacing (8.3 s per trial) | 0.17 bits/min |
+| information transfer at 63.3% | 0.052 bits/decision |
+| rate with a 3 s decision window + 1 s turnaround | 0.78 bits/min |
+| rate at the dataset's own pacing (8.3 s per trial) | 0.38 bits/min |
 
 Full numbers, including per-subject and per-fold results, are in
 [`results/results.json`](results/results.json).
@@ -37,7 +37,7 @@ the mean. That is what this kind of decoding looks like on 60 trials per person.
 ## What the channel is, and is not
 
 It is a **two-symbol** channel: left hand or right hand. At 63% accuracy a decision carries
-0.024 bits, so the honest rate is a handful of discrete intents per minute, not sentences,
+0.052 bits, so the honest rate is a handful of discrete intents per minute, not sentences,
 and only after a calibration session with that person's own EEG.
 
 The classifier runs where the signal is (on the sender's side); the "telepathy" part is the

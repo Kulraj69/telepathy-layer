@@ -102,7 +102,11 @@ def main():
             "within_subject": {k: {kk: w[k][kk] for kk in ("mean", "sd", "pooled_accuracy")} for k in w},
             "cross_run": {k: {kk: v[kk] for kk in ("mean", "sd")} for k, v in c.items()},
             "leave_one_subject_out": r.get("leave_one_subject_out", {}).get("summary", {}),
-            "information_transfer": r.get("information_transfer", {}),
+            "information_transfer": {
+                "bits_per_symbol": itr_bits_per_symbol(w["tangent_lda"]["mean"]),
+                "deployed_3s_window": {"bits_per_minute": bits_per_minute(w["tangent_lda"]["mean"], 4.0)},
+                "recorded_protocol": {"bits_per_minute": bits_per_minute(w["tangent_lda"]["mean"], 8.3)},
+            },
         }
     payload["headline"] = headline
     out = ROOT / "demo" / "data" / "demo.json"

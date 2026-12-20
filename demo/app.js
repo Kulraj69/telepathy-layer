@@ -107,7 +107,10 @@ function send(flipBit) {
 function renderHeadline() {
   const h = data.headline || {};
   const rows = [];
-  const add = (label, value, note = "") => rows.push(`<tr><td>${label}</td><td class="num">${value}</td><td class="k">${note}</td></tr>`);
+  const add = (label, value, note = "") => {
+    if (value === undefined || value === null || Number.isNaN(value)) return;
+    rows.push(`<tr><td>${label}</td><td class="num">${value}</td><td class="k">${note}</td></tr>`);
+  };
   if (h.within_subject) {
     add("within-subject 5-fold accuracy", pct(h.within_subject.tangent_lda.mean),
       `sd ${pct(h.within_subject.tangent_lda.sd)} across ${h.subjects} subjects`);
@@ -116,9 +119,10 @@ function renderHeadline() {
   }
   if (h.cross_run && h.cross_run.tangent_lda) add("across sessions (train run 7, use run 8, and back)", pct(h.cross_run.tangent_lda.mean), "no recalibration");
   if (h.leave_one_subject_out && h.leave_one_subject_out.tangent_lda) add("someone the decoder never met", pct(h.leave_one_subject_out.tangent_lda.mean), "leave-one-subject-out");
-  if (h.information_transfer) {
+  if (h.information_transfer && h.information_transfer.bits_per_symbol !== undefined) {
     add("bits per decision", h.information_transfer.bits_per_symbol.toFixed(4), "Wolpaw information transfer");
-    add("bits per minute (3 s window + 1 s turnaround)", h.information_transfer.deployed_3s_window.bits_per_minute.toFixed(2), "two symbols");
+    const bpm = h.information_transfer.deployed_3s_window && h.information_transfer.deployed_3s_window.bits_per_minute;
+    if (bpm !== undefined) add("bits per minute (3 s window + 1 s turnaround)", bpm.toFixed(2), "two symbols");
   }
   add("trials behind these numbers", h.trials ?? "—", "recorded EEG, not simulated");
   $("headline").innerHTML = `<tr><th>measure</th><th>value</th><th>note</th></tr>` + rows.join("");
